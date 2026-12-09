@@ -1,0 +1,31 @@
+# Build
+target/
+!target/*.jar
+
+# Logs
+*.log
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.classpath
+*.project
+*.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploads
+uploads/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Environment files (never commit secrets)
+.env
+.env.local
+.env.*.local

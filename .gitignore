@@ -1,0 +1,67 @@
+# Compiled class files
+**/target/
+**/*.class
+*.jar
+*.war
+
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Build output
+frontend/build/
+frontend/dist/
+**/build/
+**/dist/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# OS generated files
+.TS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Database files (H2, MySQL, etc.)
+**/*.mv.db
+**/*.mv.trace.db
+**/*.db
+backend/data/
+
+# Maven wrapper
+backend/mvn
+backend/mvn.cmd
+backend/argfile.txt
+
+# Build artifacts
+backend/target/
+frontend/build/
+
+# Inspect/bundle files
+frontend/inspect/
+
+# Temporary files
+backend/logs.txt

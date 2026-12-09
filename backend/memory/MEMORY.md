@@ -1,0 +1,2 @@
+- [Regression Fixes](regression-fixes.md) — SQL schema/data.sql conflicts that could cause registration failures
+- [Service Layer Completion](service-layer-completion.md) — JobMatrix service layer architecture and frontend fixes completed
